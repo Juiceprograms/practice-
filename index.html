@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Target Recruit - The Future of Athletic Recruitment</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0A0A0A',
+                        surface: '#121212',
+                        'surface-highlight': '#1A1A1A',
+                        electric: '#2563EB',
+                        volt: '#CCFF00',
+                    },
+                    fontFamily: {
+                        heading: ['Barlow Condensed', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-obsidian text-white">
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 py-4 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2">
+                <i data-lucide="target" class="w-8 h-8 text-electric"></i>
+                <span class="font-heading font-bold text-xl uppercase tracking-wider text-white">
+                    Target<span class="text-volt">Recruit</span>
+                </span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-10">
+                <a href="#athletes" class="text-gray-400 hover:text-white transition-colors text-sm uppercase tracking-wider font-medium">For Athletes</a>
+                <a href="#coaches" class="text-gray-400 hover:text-white transition-colors text-sm uppercase tracking-wider font-medium">For Coaches</a>
+                <a href="#features" class="text-gray-400 hover:text-white transition-colors text-sm uppercase tracking-wider font-medium">Features</a>
+                <a href="#how-it-works" class="text-gray-400 hover:text-white transition-colors text-sm uppercase tracking-wider font-medium">How It Works</a>
+            </div>
+
+            <div id="nav-buttons" class="hidden md:flex items-center gap-4">
+                <button onclick="window.location.href='auth.html'" id="get-started-btn" class="bg-electric hover:bg-electric/90 text-white font-bold uppercase tracking-wider px-6 py-2 rounded-sm shadow-[0_0_15px_rgba(37,99,235,0.4)] transition-all hover:scale-105">
+                    Get Started
+                </button>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-white">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-surface border-b border-white/5 px-6 py-6">
+            <div class="flex flex-col gap-4">
+                <a href="#athletes" class="text-gray-400 hover:text-white transition-colors text-sm uppercase tracking-wider font-medium py-2">For Athletes</a>
+                <a href="#coaches" class="text-gray-400 hover:text-white transition-colors text-sm uppercase tracking-wider font-medium py-2">For Coaches</a>
+                <a href="#features" class="text-gray-400 hover:text-white transition-colors text-sm uppercase tracking-wider font-medium py-2">Features</a>
+                <a href="#how-it-works" class="text-gray-400 hover:text-white transition-colors text-sm uppercase tracking-wider font-medium py-2">How It Works</a>
+                <button onclick="window.location.href='auth.html'" class="bg-electric hover:bg-electric/90 text-white font-bold uppercase tracking-wider px-6 py-3 rounded-sm mt-2 w-full">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1663563624897-de8972d7ce93?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxhbWVyaWNhbiUyMGZvb3RiYWxsJTIwc3RhZGl1bSUyMG5pZ2h0JTIwbGlnaHRzfGVufDB8fHx8MTc3MjI5OTM2MHww&ixlib=rb-4.1.0&q=85');"></div>
+        <div class="absolute inset-0 hero-gradient"></div>
+        
+        <div class="relative z-10 max-w-5xl mx-auto px-6 md:px-12 text-center pt-20">
+            <p class="text-electric font-mono text-sm uppercase tracking-[0.3em] mb-6">The Future of Athletic Recruitment</p>
+            
+            <h1 class="font-heading text-5xl sm:text-6xl md:text-8xl font-black uppercase tracking-tighter leading-none text-white mb-6">
+                Connect. <span class="text-volt">Compete.</span> Commit.
+            </h1>
+            
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10 font-body leading-relaxed">
+                A two-way platform bridging the gap between high school athletes and college programs. 
+                Transparency, accessibility, and strategic alignment — all in one place.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="window.location.href='auth.html'" class="bg-electric hover:bg-electric/90 text-white font-bold uppercase tracking-wider px-8 py-6 rounded-sm shadow-[0_0_20px_rgba(37,99,235,0.5)] transition-all hover:scale-105 text-base">
+                    I'm an Athlete
+                    <i data-lucide="chevron-right" class="inline ml-2 w-5 h-5"></i>
+                </button>
+                <button onclick="window.location.href='auth.html'" class="border-2 border-white/20 text-white hover:border-volt hover:text-volt hover:bg-transparent font-bold uppercase tracking-wider px-8 py-6 rounded-sm transition-all text-base">
+                    I'm a Coach
+                    <i data-lucide="chevron-right" class="inline ml-2 w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2">
+            <div class="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
+                <div class="w-1.5 h-1.5 bg-white rounded-full mt-2 animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Prop Section -->
+    <section class="py-24 md:py-32 bg-obsidian">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12">
+                <div id="athletes" class="relative group">
+                    <div class="relative h-[400px] md:h-[500px] rounded-sm overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1763639700615-225fe7fdffff?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxhdGhsZXRlJTIwc3ByaW50aW5nJTIwdHJhY2slMjBzdGFydHxlbnwwfHx8fDE3NzIyOTkzNTN8MA&ixlib=rb-4.1.0&q=85" alt="Athlete sprinting" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/60 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-8 md:p-10">
+                            <p class="text-electric font-mono text-xs uppercase tracking-[0.2em] mb-3">For Athletes</p>
+                            <h2 class="font-heading text-4xl md:text-5xl font-black uppercase tracking-tight text-white mb-4">
+                                Get Seen.<br/><span class="text-volt">Get Signed.</span>
+                            </h2>
+                            <p class="text-gray-400 text-base leading-relaxed mb-6 max-w-sm">
+                                Showcase your talents, connect directly with coaches, and find the program that fits your athletic and academic goals.
+                            </p>
+                            <button onclick="window.location.href='auth.html'" class="bg-volt text-black hover:bg-volt/90 font-bold uppercase tracking-wider px-6 py-3 rounded-sm shadow-[0_0_15px_rgba(204,255,0,0.4)] transition-all hover:scale-105">
+                                Create Profile
+                                <i data-lucide="arrow-right" class="inline ml-2 w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="coaches" class="relative group">
+                    <div class="relative h-[400px] md:h-[500px] rounded-sm overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1720716430227-82ce7abf761d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwyfHxiYXNrZXRiYWxsJTIwc3RhbmRpbmclMjBhcm91bmQlMjBjb3VydHxlbnwwfHx8MTc3MjI5OTM1N3ww&ixlib=rb-4.1.0&q=85" alt="Basketball team huddle" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/60 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-8 md:p-10">
+                            <p class="text-electric font-mono text-xs uppercase tracking-[0.2em] mb-3">For Coaches</p>
+                            <h2 class="font-heading text-4xl md:text-5xl font-black uppercase tracking-tight text-white mb-4">
+                                Find Talent.<br/><span class="text-volt">Build Dynasties.</span>
+                            </h2>
+                            <p class="text-gray-400 text-base leading-relaxed mb-6 max-w-sm">
+                                Discover verified athletes, communicate expectations clearly, and streamline your recruitment pipeline.
+                            </p>
+                            <button onclick="window.location.href='auth.html'" class="bg-electric text-white hover:bg-electric/90 font-bold uppercase tracking-wider px-6 py-3 rounded-sm shadow-[0_0_15px_rgba(37,99,235,0.4)] transition-all hover:scale-105">
+                                Join as Program
+                                <i data-lucide="arrow-right" class="inline ml-2 w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 md:py-32 bg-surface">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <p class="text-electric font-mono text-sm uppercase tracking-[0.3em] mb-4">Platform Features</p>
+                <h2 class="font-heading text-4xl md:text-6xl font-bold uppercase tracking-tight text-white">
+                    Everything You Need to <span class="text-volt">Succeed</span>
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="feature-card border border-white/5 p-8 rounded-sm">
+                    <div class="w-12 h-12 bg-electric/10 rounded-sm flex items-center justify-center mb-6">
+                        <i data-lucide="message-square" class="w-6 h-6 text-electric"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold uppercase tracking-wide text-white mb-3">Direct Messaging</h3>
+                    <p class="text-gray-400 text-base leading-relaxed">Connect directly with athletes or coaches through our secure messaging platform. No middlemen.</p>
+                </div>
+                <div class="feature-card border border-white/5 p-8 rounded-sm">
+                    <div class="w-12 h-12 bg-electric/10 rounded-sm flex items-center justify-center mb-6">
+                        <i data-lucide="shield-check" class="w-6 h-6 text-electric"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold uppercase tracking-wide text-white mb-3">Verified Stats</h3>
+                    <p class="text-gray-400 text-base leading-relaxed">All athletic statistics and achievements are verified for authenticity and accuracy.</p>
+                </div>
+                <div class="feature-card border border-white/5 p-8 rounded-sm">
+                    <div class="w-12 h-12 bg-electric/10 rounded-sm flex items-center justify-center mb-6">
+                        <i data-lucide="graduation-cap" class="w-6 h-6 text-electric"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold uppercase tracking-wide text-white mb-3">Academic Tracking</h3>
+                    <p class="text-gray-400 text-base leading-relaxed">Monitor academic eligibility and GPA requirements alongside athletic performance.</p>
+                </div>
+                <div class="feature-card border border-white/5 p-8 rounded-sm">
+                    <div class="w-12 h-12 bg-electric/10 rounded-sm flex items-center justify-center mb-6">
+                        <i data-lucide="video" class="w-6 h-6 text-electric"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold uppercase tracking-wide text-white mb-3">Video Highlights</h3>
+                    <p class="text-gray-400 text-base leading-relaxed">Upload and showcase game footage, training videos, and highlight reels.</p>
+                </div>
+                <div class="feature-card border border-white/5 p-8 rounded-sm">
+                    <div class="w-12 h-12 bg-electric/10 rounded-sm flex items-center justify-center mb-6">
+                        <i data-lucide="trending-up" class="w-6 h-6 text-electric"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold uppercase tracking-wide text-white mb-3">Performance Analytics</h3>
+                    <p class="text-gray-400 text-base leading-relaxed">Track progress over time with detailed analytics and performance metrics.</p>
+                </div>
+                <div class="feature-card border border-white/5 p-8 rounded-sm">
+                    <div class="w-12 h-12 bg-electric/10 rounded-sm flex items-center justify-center mb-6">
+                        <i data-lucide="users" class="w-6 h-6 text-electric"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold uppercase tracking-wide text-white mb-3">Program Matching</h3>
+                    <p class="text-gray-400 text-base leading-relaxed">AI-powered matching to connect athletes with programs that fit their goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-24 md:py-32 bg-obsidian">
+        <div class="max-w-5xl mx-auto px-6 md:px-12">
+            <div class="text-center mb-20">
+                <p class="text-electric font-mono text-sm uppercase tracking-[0.3em] mb-4">The Process</p>
+                <h2 class="font-heading text-4xl md:text-6xl font-bold uppercase tracking-tight text-white">
+                    How It <span class="text-volt">Works</span>
+                </h2>
+            </div>
+
+            <div class="relative">
+                <div class="hidden md:block absolute left-[39px] top-0 bottom-0 w-px bg-gradient-to-b from-electric via-electric/50 to-transparent"></div>
+                <div class="space-y-12">
+                    <div class="flex gap-8 items-start">
+                        <div class="relative z-10 w-20 h-20 bg-surface border border-electric/30 rounded-sm flex items-center justify-center shrink-0">
+                            <span class="font-heading text-2xl font-bold text-electric">01</span>
+                        </div>
+                        <div class="pt-2">
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white mb-3">Create Your Profile</h3>
+                            <p class="text-gray-400 text-base md:text-lg leading-relaxed max-w-lg">Sign up and build a comprehensive profile showcasing your athletic achievements, stats, and goals.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-8 items-start">
+                        <div class="relative z-10 w-20 h-20 bg-surface border border-electric/30 rounded-sm flex items-center justify-center shrink-0">
+                            <span class="font-heading text-2xl font-bold text-electric">02</span>
+                        </div>
+                        <div class="pt-2">
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white mb-3">Upload Highlights</h3>
+                            <p class="text-gray-400 text-base md:text-lg leading-relaxed max-w-lg">Add video highlights, game footage, and training clips to demonstrate your abilities.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-8 items-start">
+                        <div class="relative z-10 w-20 h-20 bg-surface border border-electric/30 rounded-sm flex items-center justify-center shrink-0">
+                            <span class="font-heading text-2xl font-bold text-electric">03</span>
+                        </div>
+                        <div class="pt-2">
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white mb-3">Connect with Programs</h3>
+                            <p class="text-gray-400 text-base md:text-lg leading-relaxed max-w-lg">Browse programs, receive interest from coaches, and start meaningful conversations.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-8 items-start">
+                        <div class="relative z-10 w-20 h-20 bg-surface border border-electric/30 rounded-sm flex items-center justify-center shrink-0">
+                            <span class="font-heading text-2xl font-bold text-electric">04</span>
+                        </div>
+                        <div class="pt-2">
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white mb-3">Commit & Succeed</h3>
+                            <p class="text-gray-400 text-base md:text-lg leading-relaxed max-w-lg">Make an informed decision and take the next step in your athletic career.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-obsidian border-t border-white/10 py-12 md:py-16">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-2">
+                    <a href="/" class="flex items-center gap-2 mb-4">
+                        <i data-lucide="target" class="w-8 h-8 text-electric"></i>
+                        <span class="font-heading font-bold text-xl uppercase tracking-wider text-white">
+                            Target<span class="text-volt">Recruit</span>
+                        </span>
+                    </a>
+                    <p class="text-gray-400 text-base leading-relaxed max-w-sm mb-6">
+                        Transforming collegiate athletic recruitment through transparency, accessibility, and strategic alignment.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-surface rounded-sm flex items-center justify-center text-gray-400 hover:text-electric hover:bg-surface-highlight transition-all">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-surface rounded-sm flex items-center justify-center text-gray-400 hover:text-electric hover:bg-surface-highlight transition-all">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-surface rounded-sm flex items-center justify-center text-gray-400 hover:text-electric hover:bg-surface-highlight transition-all">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-white mb-6">Platform</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#athletes" class="text-gray-400 hover:text-white transition-colors text-sm">For Athletes</a></li>
+                        <li><a href="#coaches" class="text-gray-400 hover:text-white transition-colors text-sm">For Coaches</a></li>
+                        <li><a href="#features" class="text-gray-400 hover:text-white transition-colors text-sm">Features</a></li>
+                        <li><a href="#how-it-works" class="text-gray-400 hover:text-white transition-colors text-sm">How It Works</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-white mb-6">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Cookie Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">© 2024 Target Recruit. All rights reserved.</p>
+                <p class="text-gray-500 text-sm flex items-center gap-2">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                    contact@targetrecruit.com
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
