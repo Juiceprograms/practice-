@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Athlete Profile | Target Recruit</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0A0A0A',
+                        surface: '#121212',
+                        'surface-highlight': '#1A1A1A',
+                        electric: '#2563EB',
+                        volt: '#CCFF00',
+                    },
+                    fontFamily: {
+                        heading: ['Barlow Condensed', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-obsidian text-white">
+    <div class="min-h-screen p-6">
+        <div class="max-w-3xl mx-auto">
+            <!-- Header -->
+            <div class="text-center mb-8">
+                <a href="index.html" class="inline-flex items-center gap-2 mb-4">
+                    <i data-lucide="target" class="w-10 h-10 text-electric"></i>
+                    <span class="font-heading font-bold text-2xl uppercase tracking-wider text-white">
+                        Target<span class="text-volt">Recruit</span>
+                    </span>
+                </a>
+                <h1 class="font-heading text-3xl md:text-4xl font-bold uppercase tracking-tight text-white mb-2">Create Your Athlete Profile</h1>
+                <p class="text-gray-400">Showcase your talents to college coaches</p>
+            </div>
+
+            <!-- Profile Form -->
+            <form id="profile-form" class="bg-surface border border-white/10 rounded-sm p-6 md:p-8 space-y-6">
+                <!-- Sport & Position -->
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="text-sm text-gray-400 mb-2 block">Sport *</label>
+                        <input type="text" id="sport" placeholder="e.g., Football, Basketball" required class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                    </div>
+                    <div>
+                        <label class="text-sm text-gray-400 mb-2 block">Position *</label>
+                        <input type="text" id="position" placeholder="e.g., Quarterback, Point Guard" required class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                    </div>
+                </div>
+
+                <!-- High School & Graduation Year -->
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="text-sm text-gray-400 mb-2 block">High School *</label>
+                        <input type="text" id="high_school" placeholder="Your high school name" required class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                    </div>
+                    <div>
+                        <label class="text-sm text-gray-400 mb-2 block">Graduation Year *</label>
+                        <input type="number" id="graduation_year" placeholder="2025" required min="2020" max="2030" class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                    </div>
+                </div>
+
+                <!-- GPA -->
+                <div>
+                    <label class="text-sm text-gray-400 mb-2 block">GPA *</label>
+                    <input type="number" id="gpa" placeholder="3.5" required step="0.01" min="0" max="4.0" class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                </div>
+
+                <!-- Height & Weight -->
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="text-sm text-gray-400 mb-2 block">Height</label>
+                        <input type="text" id="height" placeholder="e.g., 6'2\"" class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                    </div>
+                    <div>
+                        <label class="text-sm text-gray-400 mb-2 block">Weight</label>
+                        <input type="text" id="weight" placeholder="e.g., 180 lbs" class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                    </div>
+                </div>
+
+                <!-- Style of Play -->
+                <div>
+                    <label class="text-sm text-gray-400 mb-2 block">Style of Play</label>
+                    <textarea id="style_of_play" rows="3" placeholder="Describe your playing style..." class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric px-4 py-3 rounded-sm resize-none"></textarea>
+                </div>
+
+                <!-- Best Way to Learn -->
+                <div>
+                    <label class="text-sm text-gray-400 mb-2 block">Best Way to Learn</label>
+                    <textarea id="best_way_to_learn" rows="3" placeholder="How do you learn best? Visual, hands-on, etc." class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric px-4 py-3 rounded-sm resize-none"></textarea>
+                </div>
+
+                <!-- Stats -->
+                <div>
+                    <label class="text-sm text-gray-400 mb-2 block">Athletic Stats</label>
+                    <textarea id="stats" rows="4" placeholder="Key statistics and achievements..." class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric px-4 py-3 rounded-sm resize-none"></textarea>
+                </div>
+
+                <!-- Bio -->
+                <div>
+                    <label class="text-sm text-gray-400 mb-2 block">Bio</label>
+                    <textarea id="bio" rows="4" placeholder="Tell coaches about yourself..." class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric px-4 py-3 rounded-sm resize-none"></textarea>
+                </div>
+
+                <!-- Error Message -->
+                <p id="error-message" class="text-red-500 text-sm hidden"></p>
+
+                <!-- Submit Button -->
+                <div class="flex gap-4">
+                    <button type="button" onclick="window.location.href='index.html'" class="flex-1 bg-obsidian border border-white/10 hover:border-white/30 text-white font-bold uppercase tracking-wider h-12 rounded-sm">
+                        Cancel
+                    </button>
+                    <button type="submit" id="submit-btn" class="flex-1 bg-volt hover:bg-volt/90 text-black font-bold uppercase tracking-wider h-12 rounded-sm flex items-center justify-center gap-2">
+                        <span>Create Profile</span>
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/athlete-profile.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

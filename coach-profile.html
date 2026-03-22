@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Coach Profile | Target Recruit</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0A0A0A',
+                        surface: '#121212',
+                        'surface-highlight': '#1A1A1A',
+                        electric: '#2563EB',
+                        volt: '#CCFF00',
+                    },
+                    fontFamily: {
+                        heading: ['Barlow Condensed', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-obsidian text-white">
+    <div class="min-h-screen p-6">
+        <div class="max-w-3xl mx-auto">
+            <!-- Header -->
+            <div class="text-center mb-8">
+                <a href="index.html" class="inline-flex items-center gap-2 mb-4">
+                    <i data-lucide="target" class="w-10 h-10 text-electric"></i>
+                    <span class="font-heading font-bold text-2xl uppercase tracking-wider text-white">
+                        Target<span class="text-volt">Recruit</span>
+                    </span>
+                </a>
+                <h1 class="font-heading text-3xl md:text-4xl font-bold uppercase tracking-tight text-white mb-2">Create Your Coach Profile</h1>
+                <p class="text-gray-400">Connect with talented athletes</p>
+            </div>
+
+            <!-- Profile Form -->
+            <form id="profile-form" class="bg-surface border border-white/10 rounded-sm p-6 md:p-8 space-y-6">
+                <!-- Current Team & Sport -->
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="text-sm text-gray-400 mb-2 block">Current Team/School *</label>
+                        <input type="text" id="college" placeholder="Your current institution" required class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                    </div>
+                    <div>
+                        <label class="text-sm text-gray-400 mb-2 block">Sport *</label>
+                        <input type="text" id="sport" placeholder="e.g., Football, Basketball" required class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                    </div>
+                </div>
+
+                <!-- Program Level & Title -->
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="text-sm text-gray-400 mb-2 block">Program Level *</label>
+                        <select id="program_level" required class="w-full bg-obsidian border border-white/10 text-white focus:border-electric h-12 px-4 rounded-sm">
+                            <option value="">Select level</option>
+                            <option value="D1">Division I (D1)</option>
+                            <option value="D2">Division II (D2)</option>
+                            <option value="D3">Division III (D3)</option>
+                            <option value="NAIA">NAIA</option>
+                            <option value="JUCO">Junior College (JUCO)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="text-sm text-gray-400 mb-2 block">Your Title *</label>
+                        <input type="text" id="title" placeholder="e.g., Head Coach, Assistant" required class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                    </div>
+                </div>
+
+                <!-- Contact Phone -->
+                <div>
+                    <label class="text-sm text-gray-400 mb-2 block">Contact Phone</label>
+                    <input type="tel" id="contact_phone" placeholder="(555) 123-4567" class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric h-12 px-4 rounded-sm">
+                </div>
+
+                <!-- Last Year Team Stats -->
+                <div>
+                    <label class="text-sm text-gray-400 mb-2 block">Last Year Team Stats *</label>
+                    <textarea id="program_description" rows="4" placeholder="Share your team's performance from last season (wins, losses, championships, notable achievements, etc.)" required class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric px-4 py-3 rounded-sm resize-none"></textarea>
+                </div>
+
+                <!-- Teaching Philosophy -->
+                <div>
+                    <label class="text-sm text-gray-400 mb-2 block">How Do You Teach/Develop Athletes? *</label>
+                    <textarea id="style_of_play" rows="4" placeholder="Describe your approach to teaching and developing athletes (e.g., hands-on drills, film study, mentorship style, skill development focus, etc.)" required class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric px-4 py-3 rounded-sm resize-none"></textarea>
+                </div>
+
+                <!-- Coaching Style -->
+                <div>
+                    <label class="text-sm text-gray-400 mb-2 block">Your Coaching Style *</label>
+                    <textarea id="style_of_coaching" rows="4" placeholder="Describe your coaching philosophy and style (e.g., motivational, disciplined, player-focused, strategic, etc.)" required class="w-full bg-obsidian border border-white/10 text-white placeholder:text-gray-600 focus:border-electric px-4 py-3 rounded-sm resize-none"></textarea>
+                </div>
+
+                <!-- Error Message -->
+                <p id="error-message" class="text-red-500 text-sm hidden"></p>
+
+                <!-- Submit Button -->
+                <div class="flex gap-4">
+                    <button type="button" onclick="window.location.href='index.html'" class="flex-1 bg-obsidian border border-white/10 hover:border-white/30 text-white font-bold uppercase tracking-wider h-12 rounded-sm">
+                        Cancel
+                    </button>
+                    <button type="submit" id="submit-btn" class="flex-1 bg-electric hover:bg-electric/90 text-white font-bold uppercase tracking-wider h-12 rounded-sm flex items-center justify-center gap-2">
+                        <span>Create Profile</span>
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/coach-profile.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

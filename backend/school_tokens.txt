@@ -1,0 +1,45 @@
+SCHOOL ACCOUNT TOKENS
+============================================================
+Generated: 2026-03-21T23:28:29.927662+00:00
+Expires in: 24 hours
+
+School: Coach Marcus Reed
+Email: claflin@targetrecruit.system
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiYWZiYzgyYjItMzQ1ZC00ZWU5LTg3ZTQtNzdiNGMxNzA2NmE4Iiwicm9sZSI6ImNvYWNoIiwiZXhwIjoxNzc0MjIyMTA5fQ.R9FneLATK9H_z17Trj8__AyKqL29ryXbN_3yyZpsh34
+
+School: Coach Jamal Carter
+Email: benedict@targetrecruit.system
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMzk0MTY3NTQtYWQ3ZC00NTAwLTg3YmQtZGM1NTJjNDJjMGJhIiwicm9sZSI6ImNvYWNoIiwiZXhwIjoxNzc0MjIyMTA5fQ.-RR8yDYVhCSuUZxTQTTP1vbaEBo4_PSID2OHZFnGpPI
+
+School: Coach Andre Wilson
+Email: allen@targetrecruit.system
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMmZkOWM5ZDUtMzFlMy00MjdhLWJjMjMtZTE5ODg4YzY4OTVkIiwicm9sZSI6ImNvYWNoIiwiZXhwIjoxNzc0MjIyMTA5fQ.Gd32DCCfLOgq0YuwC5HG9y6ogllUEL5O6A3QVdoo_8w
+
+School: Coach Derrick Johnson
+Email: clarkatlanta@targetrecruit.system
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZTc3NTE4NjAtNDk0Yi00YWZiLTkxODAtNzUyOWNhNGNkNWZkIiwicm9sZSI6ImNvYWNoIiwiZXhwIjoxNzc0MjIyMTA5fQ.MwHsivkOKW81o9Uemv0Egj69rYV8ZtMTQ4kO2uh7A9I
+
+School: Coach Brian Thompson
+Email: southcarolina@targetrecruit.system
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMzYxM2U5NGYtMDM2MC00ODIwLWI3MmUtZGYzMmFlODM5MTkxIiwicm9sZSI6ImNvYWNoIiwiZXhwIjoxNzc0MjIyMTA5fQ.qE_cILi-zL49_YoGQEItpBywTVatKuyybKr_p7EDwCc
+
+School: Coach Eric Daniels
+Email: clemson@targetrecruit.system
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiYjlkMDFlMzUtNmI1Yy00NzIwLTk4ZWMtODU5YTMzMzE5N2M3Iiwicm9sZSI6ImNvYWNoIiwiZXhwIjoxNzc0MjIyMTA5fQ.cpgGfx3QmJEfILaKqWuNcX02vk9XYTUHYAhDFU6couU
+
+School: Coach Tyler Greene
+Email: uscbeaufort@targetrecruit.system
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNWM0MmViZGItNTQxNS00YTdjLWJjNjYtYTkxMjgyNDFlYzhlIiwicm9sZSI6ImNvYWNoIiwiZXhwIjoxNzc0MjIyMTA5fQ.Oq-wEBnchdY-a7jr5zqzF9EOOGz8zkr9K5JeVEPabC0
+
+School: Coach Lisa Carter
+Email: columbiacollege@targetrecruit.system
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiYzFlMjFmMGEtMGY5My00M2NmLTgwNzgtZDVjMDdhM2NjNzVjIiwicm9sZSI6ImNvYWNoIiwiZXhwIjoxNzc0MjIyMTA5fQ.JGXHpPEAjh1lnyX-oy1o-OeiG0NQQzZtbQypUsY36MM
+
+School: Coach Kevin Brooks
+Email: spartanburgmethodist@targetrecruit.system
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiYmZjMjRhMTUtYWY1Yy00ZmM2LTg3MjEtNmY1NGE0YWQxMGU1Iiwicm9sZSI6ImNvYWNoIiwiZXhwIjoxNzc0MjIyMTA5fQ.eu8nMMHV_f_2y2qBEP3COqoOmgxAAnMi3d4Cqjy0Tuw
+
+School: Coach Anthony Miller
+Email: uscsalkehatchie@targetrecruit.system
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiOWZkMzZjMWMtOTdjYi00MzNiLWIzZTYtYzZjMGE1Y2FmYzJlIiwicm9sZSI6ImNvYWNoIiwiZXhwIjoxNzc0MjIyMTA5fQ.DhZgd-874Js6euy9AA2G6m7ekUMq0bHAIAUAKKTxlfU
+

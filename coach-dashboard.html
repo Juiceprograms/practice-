@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coach Dashboard | Target Recruit</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0A0A0A',
+                        surface: '#121212',
+                        'surface-highlight': '#1A1A1A',
+                        electric: '#2563EB',
+                        volt: '#CCFF00',
+                    },
+                    fontFamily: {
+                        heading: ['Barlow Condensed', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-obsidian text-white">
+    <!-- Navbar -->
+    <nav class="border-b border-white/10 bg-surface">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2">
+                <i data-lucide="target" class="w-8 h-8 text-electric"></i>
+                <span class="font-heading font-bold text-xl uppercase tracking-wider text-white">
+                    Target<span class="text-volt">Recruit</span>
+                </span>
+            </a>
+            <div class="flex items-center gap-4">
+                <span id="user-name" class="text-gray-400 text-sm"></span>
+                <button id="logout-btn" class="text-gray-400 hover:text-white transition-colors">
+                    <i data-lucide="log-out" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="max-w-7xl mx-auto px-6 py-8">
+        <!-- Welcome Section -->
+        <div class="mb-8">
+            <h1 class="font-heading text-4xl font-bold uppercase tracking-tight text-white mb-2">
+                Welcome Back, Coach <span class="text-electric" id="welcome-name">Coach</span>!
+            </h1>
+            <p class="text-gray-400">Your recruitment dashboard</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            <!-- Profile Card -->
+            <div class="md:col-span-2 bg-surface border border-white/10 rounded-sm p-6">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="font-heading text-2xl font-bold uppercase tracking-tight text-white">Program Profile</h2>
+                    <button class="text-electric hover:text-electric/80 text-sm uppercase tracking-wider font-bold">Edit</button>
+                </div>
+                
+                <div id="profile-content" class="space-y-4">
+                    <!-- Profile data will be loaded here -->
+                    <div class="flex items-center justify-center py-12">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="space-y-4">
+                <div class="bg-surface border border-white/10 rounded-sm p-6">
+                    <h3 class="font-heading text-xl font-bold uppercase tracking-tight text-white mb-4">Quick Actions</h3>
+                    <div class="space-y-3">
+                        <button class="w-full bg-electric hover:bg-electric/90 text-white font-bold uppercase tracking-wider px-4 py-3 rounded-sm flex items-center justify-center gap-2 text-sm">
+                            <i data-lucide="search" class="w-4 h-4"></i>
+                            <span>Search Athletes</span>
+                        </button>
+                        <button class="w-full bg-obsidian border border-white/10 hover:border-white/30 text-white font-bold uppercase tracking-wider px-4 py-3 rounded-sm flex items-center justify-center gap-2 text-sm">
+                            <i data-lucide="star" class="w-4 h-4"></i>
+                            <span>View Favorites</span>
+                        </button>
+                        <button class="w-full bg-obsidian border border-white/10 hover:border-white/30 text-white font-bold uppercase tracking-wider px-4 py-3 rounded-sm flex items-center justify-center gap-2 text-sm">
+                            <i data-lucide="message-square" class="w-4 h-4"></i>
+                            <span>View Messages</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/coach-dashboard.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

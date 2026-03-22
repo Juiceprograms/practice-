@@ -1,0 +1,113 @@
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0A0A0A;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #262626;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #404040;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Glass card effect */
+.glass-card {
+    background: rgba(18, 18, 18, 0.4);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Hero gradient */
+.hero-gradient {
+    background: linear-gradient(to bottom, 
+        rgba(10, 10, 10, 0.3) 0%, 
+        rgba(10, 10, 10, 0.8) 60%, 
+        rgba(10, 10, 10, 0.95) 100%
+    );
+}
+
+/* Feature card hover effect */
+.feature-card {
+    transition: all 0.3s ease;
+    background: rgba(18, 18, 18, 0.5);
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.2);
+    border-color: rgba(37, 99, 235, 0.3);
+}
+
+/* Navbar scroll effect */
+#navbar.scrolled {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Tab button styles */
+.tab-btn {
+    color: #9CA3AF;
+    background: transparent;
+    transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+    background: #2563EB;
+    color: #FFFFFF;
+}
+
+/* Prevent form jumping */
+#login-form, #register-form {
+    min-height: 300px;
+}
+
+#login-form.hidden, #register-form.hidden {
+    display: none;
+}
+
+/* Loading spinner */
+.spinner {
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-top-color: #FFFFFF;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Form focus styles */
+input:focus {
+    outline: none;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 1px #2563EB;
+}
+
+/* Button hover effects */
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+button:not(:disabled):hover {
+    transform: scale(1.02);
+}
+
+button:not(:disabled):active {
+    transform: scale(0.98);
+}
